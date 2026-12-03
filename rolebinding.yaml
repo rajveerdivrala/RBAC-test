@@ -1,5 +1,5 @@
 apiVersion: rbac.authorization.k8s.io/v1
-# This role binding allows "rajdevrala@gmail.com" to read pods in the "default" namespace.
+# This role binding allows "rajdevrala@gmail.com" to read pods in the "dev-test" namespace.
 # You need to already have a Role named "secret-reader" in that namespace.
 kind: RoleBinding
 metadata:
